@@ -1,0 +1,20 @@
+git remote add origin https://github.com/megha123kumaricom/Javascript-Projects.git
+git branch -M main
+git push -u origin main
+mongodb+srv://edhublive:erupqRxEQaLRizJd@edhublive.bqun5.mongodb.net/edhublive?retryWrites=true&w=majority&appName=Edhublive
+// AUTH ENDPOINTS
+export const endpoints = {
+  SENDOTP_API: "https://edhublive.onrender.com/api/v1/auth/sendotp",
+  SIGNUP_API: "https://edhublive.onrender.com/api/v1/auth/signup",
+  LOGIN_API: "https://edhublive.onrender.com/api/v1/auth/login",
+  RESETPASSTOKEN_API: "https://edhublive.onrender.com/api/v1/auth/reset-password-token",
+  RESETPASSWORD_API: "https://edhublive.onrender.com/api/v1/auth/reset-password",
+  SENDOTP_API: "http://localhost:4000/api/v1/auth/sendotp",
+  SIGNUP_API: "http://localhost:4000/api/v1/auth/signup",
+  LOGIN_API: "http://localhost:4000/api/v1/auth/login",
+  RESETPASSTOKEN_API: "http://localhost:4000/api/v1/auth/reset-password-token",
+  RESETPASSWORD_API: "http://localhost:4000/api/v1/auth/reset-password",
+}
+
+
+dwrmlyl4f
